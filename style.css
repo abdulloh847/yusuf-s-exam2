@@ -1,0 +1,132 @@
+nav{
+    display: flex;
+    justify-content: space-around;
+}
+.a-1{
+    margin-top: 15px;
+    text-decoration: none;
+    color: black;
+}
+.btn-1{
+    border: 2px solid #DE2E54 ;
+    border-radius: 9px;
+    color: #DE2E54;
+    width: 200px;
+}
+.a-2{
+      margin-top: 15px;
+    text-decoration: none;
+    color: #DE2E54;
+}
+main{
+    background-image: url(image\ 4.png);
+    height: 533px;
+    width: 1440px;
+    text-align: center;
+    margin-left: 39px;
+display: flex;
+align-items: end;
+justify-content: space-around;
+background-repeat:no-repeat ;
+margin-top: 40px;
+
+}
+.main-img-txt{
+    margin: auto;
+    width: 40%;
+    display: block;
+    justify-content: space-evenly;
+
+}
+.btn-4{
+    background-color: #DE2E54CC;
+    color: white;
+    height: 27px;
+    border-radius: 8px;
+    border: 1px solid #DE2E54CC;
+}
+.main-img-txt p{
+color: white;
+font-size: 27px;
+}
+h2{
+    text-align: center;
+    margin-top: 50px;
+}
+.big-div{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    gap: 64px;
+}
+.big-div-1{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    gap: 64px;
+    margin-top: 40px;
+}
+.big-lbl{
+width: 1440px;
+height: 669px;
+background-color: #0EB4C1;
+
+margin: auto;
+
+}
+.big-lbl h1{
+text-align: center;
+font-size: 64px;
+
+}
+.kola{
+    width: 540px;
+height: 381px;
+border-radius: 10px;
+background-color: #FFFF;
+}
+.pl-1{
+    display: block;
+}
+.karta-lbl{
+    display: flex;
+    justify-content: space-evenly;
+}
+.inp-1{
+    width: 460px;
+height: 39.10548400878906px;
+margin-top: 20px;
+margin-left: 40px;
+border-radius: 5px;
+height: -5px;
+}
+.btn-p{
+    width: 464px;
+height: 39.10548400878906px;
+margin-left: 40px;
+border-radius: 5px;
+height: -5px;
+background-color: #38CC8B;
+border: 1px solid #38CC8B;
+box-shadow: 0px -4px 0px #38CC8B;
+}
+.karta-lbl iframe{
+    border-radius: 5px;
+}
+footer{
+height: 97.93565368652344px;
+background-color: black;
+width: 1440px;
+margin: auto;
+}
+.txt-1 {
+    text-decoration: none;
+    color: white;
+    gap: 40px;
+    display: flex;
+ 
+    margin-left: 1000px;
+}
+.xz{
+  color: #DE2E54;
+}
